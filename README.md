@@ -6,7 +6,7 @@ I build done-for-you AI agents that help owner-operators sell. Trades and boutiq
 
 ## Live demos
 - **[Follow-Up Fortune](https://daafneem.github.io/quote-recovery-sprint/calculator/)** — Your quotes aren't losing. Your follow-up is. See the money sitting in ghosted quotes.
-- **[Never Ghosted](https://daafneem.github.io/quote-recovery-sprint/demo/)** — Watch an enquiry get answered, booked, quoted and closed. Fake data. Real workflow.
+- **[Never Ghosted](https://daafneem.github.io/quote-recovery-sprint/demo/)** — Simulated demo, fake data, real workflow: enquiry answered, booked, quoted, followed up, closed.
 
 ## Building now
 - **Quote Recovery Sprint** — 14 days. Enquiry answered in under 5 minutes. Quote followed up day 2, 5 and 10. Owner gets a morning brief. Human approves anything sensitive.
@@ -22,7 +22,7 @@ I build done-for-you AI agents that help owner-operators sell. Trades and boutiq
 - English and Spanish. Spanish-speaking markets are my edge in the Nordics.
 
 ## Now
-- Warm pilots running: construction firm, boutique
+- First pilot baseline being measured. Results published here when real.
 - Open to part-time / fractional GTM, Helsinki or Stockholm, English-language
 - Building in public. One commit a day.
 
